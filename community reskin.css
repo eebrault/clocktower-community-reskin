@@ -815,3 +815,12 @@ dialog.modal ul.tokens .token {
 #tab-npcs > section > ul {
     outline: 1px solid #505364 !important;
 }
+
+/* ===== USER PROFILE STATISTICS TOKENS ===== */
+
+.user ul.profile .stats .role {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
+    border-radius: 50% !important;
+    border: 2px solid #000 !important;
+}
