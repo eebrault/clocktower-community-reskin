@@ -26,8 +26,11 @@
 /* ===== TOWN SQUARE BACKGROUND ===== */
 
 #grimoire #center {
-    background-image: none !important;
     background-color: #252532 !important;
+}
+
+#grimoire #center:not([style*="background-image"]) {
+    background-image: none !important;
 }
 
 /* ===== BUTTONS ===== */
