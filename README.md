@@ -38,7 +38,7 @@ No downloads required!
 
 5. Enter the following URL:
 
-   `INSERT RAW GITHUB URL HERE`
+   https://raw.githubusercontent.com/lenaunicornlove-1/clocktower-community-reskin/refs/heads/main/community%20reskin.css
 
 6. Ensure **Custom CSS Rules** is enabled.
 
