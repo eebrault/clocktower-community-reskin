@@ -758,3 +758,10 @@ button:not(:disabled):hover {
     margin: auto;
     pointer-events: none;
 }
+
+/* ===== BLUFF TOKEN BACKGROUNDS ===== */
+
+#tab-bluffs .token {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
+}
