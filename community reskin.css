@@ -741,3 +741,20 @@ button:not(:disabled):hover {
 #grimoire.townsquare .player .life::before {
     background-image: none !important;
 }
+/* ===== DISCONNECTED PLAYER AVATAR ===== */
+
+#grimoire .player-avatar.chat-video.offline {
+    background-image: none !important;
+    background-color: var(--raised) !important;
+    border-color: var(--rainbow-red) !important;
+}
+
+#grimoire .player-avatar.chat-video.offline::after {
+    content: "Offline";
+    color: var(--rainbow-red);
+    font-family: var(--font);
+    font-size: 0.65em;
+    font-weight: 600;
+    margin: auto;
+    pointer-events: none;
+}
