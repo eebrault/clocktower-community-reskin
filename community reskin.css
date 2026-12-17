@@ -693,12 +693,6 @@ button:not(:disabled):hover {
     background-color: #dce0e8 !important;
 }
 
-/* Remove decorative token textures */
-#grimoire.townsquare .player .life::before,
-#grimoire.townsquare .player .life::after {
-    background-image: none !important;
-}
-
 /* Player-count information box */
 #grimoire .town-info .box {
     background: #242530 !important;
@@ -717,4 +711,16 @@ button:not(:disabled):hover {
 /* Return to Grimoire text */
 #grimoire .town-info .box p {
     color: #b8bfce !important;
+}
+
+/* ===== VOTE NUMBER ALIGNMENT ===== */
+
+#grimoire.townsquare.vote .overlay span.vote {
+    letter-spacing: 0 !important;
+    height: 100% !important;
+    width: 100% !important;
+    left: 0 !important;
+    justify-content: center !important;
+    align-items: center !important;
+    line-height: 1 !important;
 }
