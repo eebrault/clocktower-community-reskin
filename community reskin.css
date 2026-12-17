@@ -25,9 +25,15 @@
 
 /* ===== TOWN SQUARE BACKGROUND ===== */
 
+/* ===== BACKGROUND WITH CUSTOM IMAGE SUPPORT ===== */
+
 #grimoire #center {
-    background-image: none !important;
     background-color: #252532 !important;
+}
+
+#grimoire #center:not([style*="background-image"]),
+#grimoire #center[style*="/assets/background1-"] {
+    background-image: none !important;
 }
 
 /* ===== BUTTONS ===== */
