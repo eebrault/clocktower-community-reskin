@@ -1,1 +1,720 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
+/* COMMUNITY RESKIN v1.0 — RAINBOW EDITION */
+
+/* ===== THEME PALETTE ===== */
+:root {
+    --surface: #252531;
+    --panel: #242632;
+    --raised: #353e50;
+    --hover: #454e60;
+    --selected: #505065;
+    --text: #eeeeee;
+    --border: #55586a;
+    --font: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --rainbow-red: #F28B94;
+    --rainbow-orange: #F5B878;
+    --rainbow-yellow: #F5DB85;
+    --rainbow-green: #98D5AD;
+    --rainbow-blue: #8BCDE8;
+    --rainbow-indigo: #A5A9ED;
+    --rainbow-violet: #C79BE8;
+}
+
+/* ===== BASE STYLING ===== */
+
+/* ===== TOWN SQUARE BACKGROUND ===== */
+
+#grimoire #center {
+    background-image: none !important;
+    background-color: #252532 !important;
+}
+
+/* ===== BUTTONS ===== */
+
+button,
+#grimoire div.button {
+    font-family: var(--font) !important;
+    background-image: none !important;
+    background-color: #383847 !important;
+    color: var(--text) !important;
+    border: 1px solid #77778a !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+button:hover,
+#grimoire div.button:hover {
+    background-color: var(--selected) !important;
+}
+
+/* ===== CHARACTER SHEET ===== */
+
+#tab-character,
+#tab-character section {
+    background-image: none !important;
+    background-color: var(--panel) !important;
+    color: var(--text) !important;
+    font-family: var(--font) !important;
+}
+
+/* Continuous category strip background */
+
+#tab-character section {
+    background-image: linear-gradient(
+        to right,
+        var(--raised) 0%,
+        var(--raised) 8%,
+        var(--panel) 8%,
+        var(--panel) 100%
+    ) !important;
+}
+
+/* Character category backgrounds */
+
+#tab-character .team {
+    background-image: none !important;
+    background-color: transparent !important;
+    color: var(--text) !important;
+    border-bottom: 1px solid #454858 !important;
+    margin-bottom: 0 !important;
+}
+
+#tab-character .team ul {
+    background-image: none !important;
+    background-color: var(--panel) !important;
+    color: var(--text) !important;
+}
+
+/* Vertical character category labels */
+
+#tab-character .team aside {
+    background-image: none !important;
+    background-color: var(--raised) !important;
+    color: var(--text) !important;
+    font-family: var(--font) !important;
+    text-shadow: none !important;
+    align-self: stretch !important;
+    justify-content: center !important;
+    align-items: center !important;
+    height: auto !important;
+    border-radius: 0 !important;
+}
+
+#tab-character .team::after {
+    background-image: none !important;
+}
+
+/* Character ability descriptions */
+
+#tab-character .team .ability {
+    color: var(--text) !important;
+    text-shadow: none !important;
+}
+
+/* Good character names */
+
+#tab-character .team-townsfolk .name,
+#tab-character .team-townsfolk .almanac,
+#tab-character .team-outsider .name,
+#tab-character .team-outsider .almanac {
+    color: #8ed4fa !important;
+}
+
+/* Evil character names */
+
+#tab-character .team-minion .name,
+#tab-character .team-minion .almanac,
+#tab-character .team-demon .name,
+#tab-character .team-demon .almanac {
+    color: #ff919b !important;
+}
+
+/* ===== VERTICAL SIDEBAR TABS ===== */
+
+#grimoire aside.tab > .label {
+    font-family: var(--font) !important;
+    background-image: none !important;
+    background-color: var(--raised) !important;
+    color: var(--tab-color, var(--rainbow-violet)) !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+    border: 1px solid var(--tab-color, var(--rainbow-violet)) !important;
+    border-radius: 6px !important;
+}
+
+/* ===== VOICE CHAT PANEL ===== */
+
+#tab-chat {
+    background-image: none !important;
+    background-color: var(--panel) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+/* Voice room containers */
+
+#tab-chat .channel {
+    background-image: none !important;
+    background-color: var(--raised) !important;
+    border: 1px solid var(--border) !important;
+    border-left: 3px solid var(--room-color, var(--rainbow-violet)) !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+    box-sizing: border-box !important;
+    height: auto !important;
+    min-height: 1.8em !important;
+    padding: 0 !important;
+    margin: 4px 0 !important;
+}
+
+/* Voice room title positioning */
+
+#tab-chat .channel > .title {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    position: relative !important;
+    top: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 1.8em !important;
+    padding: 4px 10px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+/* Voice room names */
+
+#tab-chat .channel > .title > b {
+    font-family: var(--font) !important;
+    line-height: 1.2 !important;
+    text-shadow: none !important;
+    position: relative !important;
+    top: auto !important;
+    transform: none !important;
+    margin: 0 !important;
+}
+
+/* ===== UNCLAIMED PLAYER SEATS ===== */
+
+#grimoire .player-avatar.unclaimed {
+    background-image: none !important;
+    background-color: var(--raised) !important;
+}
+
+/* ===== CHARACTER TOKENS ===== */
+
+#grimoire .circle .player > .token {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
+}
+
+/* ===== PLAYER NAMEPLATES ===== */
+
+#grimoire .nameplate-container {
+    font-family: var(--font) !important;
+    text-shadow: none !important;
+}
+
+/* Voice room occupants */
+
+#tab-chat .channel > .name {
+    padding: 2px 10px 4px !important;
+    box-sizing: border-box !important;
+    text-shadow: none !important;
+}
+
+/* Player nameplates */
+
+#grimoire .nameplate {
+    font-family: var(--font) !important;
+    background-image: none !important;
+    background-color: var(--raised) !important;
+    text-shadow: none !important;
+    border-radius: 5px !important;
+}
+
+/* Empty seat nameplates */
+
+#grimoire .nameplate.empty {
+    background-color: #303746 !important;
+    color: #c5cad4 !important;
+}
+
+/* Public text chat panel */
+
+#tab-text {
+    background-image: none !important;
+    background-color: var(--panel) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+/* Text chat header */
+
+#tab-text .tabs {
+    background-image: none !important;
+    background-color: var(--raised) !important;
+    border-bottom: 1px solid var(--border) !important;
+    box-shadow: none !important;
+}
+
+/* Text chat input */
+
+#tab-text input,
+#tab-text textarea {
+    background-image: none !important;
+    background-color: var(--raised) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 5px !important;
+    font-family: var(--font) !important;
+}
+
+#tab-text input::placeholder,
+#tab-text textarea::placeholder {
+    color: #b5bbc8 !important;
+}
+
+/* Bottom-right game status */
+
+#version,
+#version .phase,
+#version .version {
+    background-image: none !important;
+    background-color: #303746 !important;
+    font-family: var(--font) !important;
+    text-shadow: none !important;
+}
+
+#version {
+    box-shadow: inset 0 2px 0 var(--rainbow-indigo) !important;
+    border-radius: 6px 0 0 0 !important;
+}
+
+/* Storyteller token in private conversations */
+
+#grimoire #whispers li.storyteller > .token {
+    background-color: var(--raised) !important;
+}
+
+/* Settings gear container */
+
+#controls .menu > svg {
+    background-image: none !important;
+    background-color: var(--raised) !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+    color: var(--text) !important;
+}
+
+/* Settings gear hover */
+
+#controls .menu > svg:hover {
+    background-color: var(--selected) !important;
+}
+
+/* All modal windows */
+
+dialog.modal {
+    background: var(--surface) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--selected) !important;
+    box-shadow: none !important;
+}
+
+/* Modal headers */
+
+dialog.modal > .header {
+    border-image: linear-gradient(
+        90deg,
+        var(--rainbow-red),
+        var(--rainbow-orange),
+        var(--rainbow-yellow),
+        var(--rainbow-green),
+        var(--rainbow-blue),
+        var(--rainbow-indigo),
+        var(--rainbow-violet)
+    ) 1 !important;
+    border-bottom-width: 3px !important;
+    border-bottom-style: solid !important;
+
+    background: var(--surface) !important;
+    border-color: var(--selected) !important;
+    text-shadow: none !important;
+}
+
+/* Edition selection cards */
+
+.modal-backdrop.editions li.edition {
+    background: var(--raised) !important;
+    border: 1px solid var(--selected) !important;
+    box-shadow: none !important;
+    border-radius: 6px !important;
+    color: var(--text) !important;
+}
+
+.modal-backdrop.editions li.edition.selected {
+    background: var(--hover) !important;
+    border-color: var(--rainbow-green) !important;
+}
+
+.modal-backdrop.editions li.edition:hover {
+    background: var(--hover) !important;
+}
+
+/* Edition headings and descriptions */
+
+.modal-backdrop.editions h3,
+.modal-backdrop.editions h4,
+.modal-backdrop.editions .description {
+    color: var(--text) !important;
+    font-family: var(--font) !important;
+    text-shadow: none !important;
+}
+
+/* Edition selection footer */
+
+.modal-backdrop.editions .generic {
+    background: var(--surface) !important;
+    color: var(--text) !important;
+}
+
+/* Edition selection buttons */
+
+.modal-backdrop.editions .button {
+    background: var(--raised) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--selected) !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+.modal-backdrop.editions .button:hover {
+    background: var(--hover) !important;
+}
+
+/* First Night and Other Nights panels */
+
+#tab-firstnight,
+#tab-othernight {
+    background: var(--surface) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--selected) !important;
+    box-shadow: none !important;
+}
+
+/* Remove night-order parchment and orange artwork */
+
+#tab-firstnight > section > ul,
+#tab-othernight > section > ul {
+    background-image: none !important;
+    background-color: var(--surface) !important;
+    color: var(--text) !important;
+}
+
+/* Night-order default text */
+
+#tab-firstnight li,
+#tab-othernight li {
+    color: var(--text);
+    text-shadow: none !important;
+}
+
+/* Night-order footers */
+
+#tab-firstnight > footer,
+#tab-othernight > footer {
+    background: var(--surface) !important;
+    border-color: var(--selected) !important;
+}
+
+/* Good character names */
+
+.night-order li.team-townsfolk .name,
+.night-order li.team-outsider .name {
+    color: #8ecae6 !important;
+}
+
+/* Evil character names */
+
+.night-order li.team-minion .name,
+.night-order li.team-demon .name {
+    color: #f08080 !important;
+}
+
+/* Player and seat names beneath characters */
+
+.night-order li .name small {
+    color: var(--text) !important;
+    text-shadow: none !important;
+}
+
+/* Default night-order headings */
+
+.night-order li:not([class*="team-"]) .name {
+    color: var(--text) !important;
+}
+
+body,
+#app,
+#app *:not(svg):not(svg *):not(i) {
+    font-family: var(--font) !important;
+}
+
+/* Private chat room colors */
+#tab-chat li.channel:nth-child(1) {
+    --room-color: var(--rainbow-red);
+}
+
+#tab-chat li.channel:nth-child(2) {
+    --room-color: var(--rainbow-orange);
+}
+
+#tab-chat li.channel:nth-child(3) {
+    --room-color: var(--rainbow-yellow);
+}
+
+#tab-chat li.channel:nth-child(4) {
+    --room-color: var(--rainbow-green);
+}
+
+#tab-chat li.channel:nth-child(5) {
+    --room-color: var(--rainbow-blue);
+}
+
+/* Room accents */
+#tab-chat li.channel:not(.active) > .title > b {
+    color: var(--room-color, var(--rainbow-violet)) !important;
+}
+
+/* Rainbow town square */
+#center ul.circle > li:nth-child(7n+1) {
+    --seat-color: var(--rainbow-red);
+}
+
+#center ul.circle > li:nth-child(7n+2) {
+    --seat-color: var(--rainbow-orange);
+}
+
+#center ul.circle > li:nth-child(7n+3) {
+    --seat-color: var(--rainbow-yellow);
+}
+
+#center ul.circle > li:nth-child(7n+4) {
+    --seat-color: var(--rainbow-green);
+}
+
+#center ul.circle > li:nth-child(7n+5) {
+    --seat-color: var(--rainbow-blue);
+}
+
+#center ul.circle > li:nth-child(7n+6) {
+    --seat-color: var(--rainbow-indigo);
+}
+
+#center ul.circle > li:nth-child(7n+7) {
+    --seat-color: var(--rainbow-violet);
+}
+
+/* Recolor empty seat borders */
+#center ul.circle > li > .player-avatar.unclaimed {
+    border-color: var(--seat-color) !important;
+}
+
+/* =========================================
+   RAINBOW EDITION — GLOBAL ACCENTS
+   ========================================= */
+
+/* Sidebar accents follow panel identity, not DOM position. */
+#grimoire aside.tab:has(#tab-chat) { --tab-color: var(--rainbow-red); }
+#grimoire aside.tab:has(#tab-text) { --tab-color: var(--rainbow-orange); }
+#grimoire aside.tab:has(#tab-bluffs) { --tab-color: var(--rainbow-yellow); }
+#grimoire aside.tab.character { --tab-color: var(--rainbow-green); }
+#grimoire aside.tab.night-order.first { --tab-color: var(--rainbow-blue); }
+#grimoire aside.tab.night-order.other { --tab-color: var(--rainbow-indigo); }
+
+/* Modal tabs and text chat tabs */
+.modal ul.tabs > li:nth-child(7n+1),
+#tab-text ul.tabs > li:nth-child(7n+1) {
+    --tab-color: var(--rainbow-red);
+}
+
+.modal ul.tabs > li:nth-child(7n+2),
+#tab-text ul.tabs > li:nth-child(7n+2) {
+    --tab-color: var(--rainbow-orange);
+}
+
+.modal ul.tabs > li:nth-child(7n+3),
+#tab-text ul.tabs > li:nth-child(7n+3) {
+    --tab-color: var(--rainbow-yellow);
+}
+
+.modal ul.tabs > li:nth-child(7n+4),
+#tab-text ul.tabs > li:nth-child(7n+4) {
+    --tab-color: var(--rainbow-green);
+}
+
+.modal ul.tabs > li:nth-child(7n+5),
+#tab-text ul.tabs > li:nth-child(7n+5) {
+    --tab-color: var(--rainbow-blue);
+}
+
+.modal ul.tabs > li:nth-child(7n+6),
+#tab-text ul.tabs > li:nth-child(7n+6) {
+    --tab-color: var(--rainbow-indigo);
+}
+
+.modal ul.tabs > li:nth-child(7n+7),
+#tab-text ul.tabs > li:nth-child(7n+7) {
+    --tab-color: var(--rainbow-violet);
+}
+
+dialog.modal ul.tabs > li,
+#tab-text ul.tabs > li {
+    background-image: none !important;
+    background-color: var(--raised) !important;
+    border-color: var(--selected) !important;
+    text-shadow: none !important;
+    color: var(--tab-color, #E5E5EE) !important;
+    box-shadow: inset 0 -2px 0 var(--tab-color) !important;
+}
+
+dialog.modal ul.tabs > li:not(.active):hover {
+    background-color: var(--hover) !important;
+}
+
+/* Selected modal tabs */
+dialog.modal ul.tabs > li.active {
+    background: var(--tab-color) !important;
+    color: #242530 !important;
+}
+
+/* Active text chat tab */
+#tab-text ul.tabs > li.active {
+    background-color: var(--hover) !important;
+    box-shadow: inset 0 -4px 0 var(--tab-color) !important;
+    font-weight: 700 !important;
+}
+
+/* General button accents */
+#grimoire div.button:not(.disabled),
+.button:not(.disabled),
+button:not(:disabled) {
+    border-color: var(--rainbow-indigo) !important;
+}
+
+#grimoire div.button:not(.disabled):hover,
+.button:not(.disabled):hover,
+button:not(:disabled):hover {
+    border-color: var(--rainbow-violet) !important;
+    box-shadow: 0 0 6px #C79BE840 !important;
+}
+
+/* Request Private Chat */
+#tab-chat footer .button {
+    color: var(--rainbow-violet) !important;
+    border-color: var(--rainbow-violet) !important;
+}
+
+/* Settings gear */
+#controls .menu .fa-gear {
+    color: var(--rainbow-violet) !important;
+}
+
+/* Text input focus */
+#tab-text input:focus,
+.modal input:not([type="color"]):focus,
+.modal textarea:focus {
+    outline: 1px solid var(--rainbow-blue) !important;
+}
+
+/* ===== CHARACTER SHEET CLEANUP ===== */
+
+/* Remove decorative script logo */
+#tab-character section > img.logo {
+    display: none !important;
+}
+
+/* Script title and associated icon */
+#tab-character a.title,
+#tab-character a.title svg {
+    color: #e8eaf0 !important;
+    fill: currentColor !important;
+}
+
+/* Remove decorative footer artwork */
+#tab-character .hint > img {
+    display: none !important;
+}
+
+/* Reformat first-night hint */
+#tab-character .hint {
+    background: none !important;
+    background-image: none !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 8px 12px !important;
+}
+
+/* Preserve functional hint text */
+#tab-character .hint > span {
+    position: static !important;
+    transform: none !important;
+    width: auto !important;
+    color: #b8bfce !important;
+    font-family: inherit !important;
+    text-align: center !important;
+}
+
+/* ===== NIGHT ORDER LOGO CLEANUP ===== */
+
+#tab-firstnight section > img.logo,
+#tab-othernight section > img.logo {
+    display: none !important;
+}
+
+/* ===== TOWN SQUARE CLEANUP ===== */
+
+/* Neutral token backs */
+#grimoire.townsquare .player .life {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
+}
+
+/* Remove decorative token textures */
+#grimoire.townsquare .player .life::before,
+#grimoire.townsquare .player .life::after {
+    background-image: none !important;
+}
+
+/* Player-count information box */
+#grimoire .town-info .box {
+    background: #242530 !important;
+    border: 1px solid #505364 !important;
+    border-radius: 8px !important;
+    color: #e8eaf0 !important;
+    box-shadow: none !important;
+}
+
+/* Player-count table */
+#grimoire .town-info .box table {
+    background: transparent !important;
+    color: inherit !important;
+}
+
+/* Return to Grimoire text */
+#grimoire .town-info .box p {
+    color: #b8bfce !important;
+}
