@@ -724,3 +724,20 @@ button:not(:disabled):hover {
     align-items: center !important;
     line-height: 1 !important;
 }
+
+/* ===== SOLID LIFE STATUS COLORS ===== */
+
+/* Alive — pastel yellow */
+#grimoire.townsquare .player .life {
+    background-color: var(--rainbow-yellow) !important;
+}
+
+/* Dead — pastel purple */
+#grimoire.townsquare .player.dead .life {
+    background-color: var(--rainbow-violet) !important;
+}
+
+/* Remove decorative death artwork only */
+#grimoire.townsquare .player .life::before {
+    background-image: none !important;
+}
