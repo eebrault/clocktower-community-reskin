@@ -793,3 +793,25 @@ dialog.modal ul.tokens .token {
     background-image: none !important;
     background-color: #dce0e8 !important;
 }
+
+/* ===== NPC TOKEN BACKGROUNDS ===== */
+
+#tab-npcs .token {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
+}
+
+/* ===== NPC PANEL BACKGROUND ===== */
+
+#tab-npcs,
+#tab-npcs > section,
+#tab-npcs > section > ul {
+    background-image: none !important;
+    background-color: #242530 !important;
+    box-shadow: none !important;
+    border-radius: 8px !important;
+}
+
+#tab-npcs > section > ul {
+    outline: 1px solid #505364 !important;
+}
