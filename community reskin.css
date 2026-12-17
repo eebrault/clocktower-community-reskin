@@ -771,3 +771,25 @@ button:not(:disabled):hover {
     background-image: none !important;
     background-color: #dce0e8 !important;
 }
+
+/* ===== BLUFFS PANEL BACKGROUND ===== */
+
+#tab-bluffs,
+#tab-bluffs > section,
+#tab-bluffs > section > ul {
+    background-image: none !important;
+    background-color: #242530 !important;
+    box-shadow: none !important;
+    border-radius: 8px !important;
+}
+
+#tab-bluffs > section > ul {
+    outline: 1px solid #505364 !important;
+}
+
+/* ===== CHARACTER SELECTION TOKENS ===== */
+
+dialog.modal ul.tokens .token {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
+}
