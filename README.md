@@ -10,6 +10,8 @@ The theme replaces as much of the original app styling and decorative branding a
 
 It is freely available to anyone who wishes to use, modify or share it.
 
+**AI disclosure:** This community reskin was developed with AI-assisted CSS authoring and troubleshooting. Design decisions, implementation, manual testing, and refinements were carried out by me, with additional testing and feedback from community volunteers.
+
 ## Features
 
 - Modern, dark interface
