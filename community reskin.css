@@ -824,3 +824,40 @@ dialog.modal ul.tokens .token {
     border-radius: 50% !important;
     border: 2px solid #000 !important;
 }
+
+/* ===== STORYTELLER CHARACTER TOKENS ===== */
+
+.storytellers .token {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
+}
+
+/* ===== CHAT PARTICIPANT SPACING ===== */
+
+#tab-chat .channel > .name {
+    padding: 2px 3px 4px !important;
+}
+
+/* ===== STORYTELLER WHISPER TOKENS ===== */
+#grimoire #whispers .storyteller .token:not(.has-role) {
+    background-image: url("/assets/card-bluffs-B1NMxv_e.webp") !important;
+    background-color: #6650a4 !important;
+    background-size: 95% !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    border-radius: 50% !important;
+}
+
+/* ===== STORYTELLER WHISPER TOKEN EYES ===== */
+#grimoire #whispers .storyteller .token:not(.has-role) {
+    background-image: url("https://botc.app/assets/card-bluffs-BlNMxv_e.webp") !important;
+    background-size: 95% !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+/* ===== PLAYER WHISPER TOKENS ===== */
+#grimoire #whispers li.video > .token.has-role {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
+}
