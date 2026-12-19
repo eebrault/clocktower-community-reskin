@@ -896,3 +896,23 @@ dialog.modal ul.tokens .token {
     background-image: none !important;
     background-color: #6650a4 !important;
 }
+
+/* ===== CUSTOM SCRIPT NAME SCALING ===== */
+
+#grimoire .town-info .edition .meta {
+    max-width: 100% !important;
+    font-size: 90% !important;
+    line-height: 1.25 !important;
+    text-align: center !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    overflow: visible !important;
+    display: block !important;
+    -webkit-line-clamp: unset !important;
+}
+
+/* ===== CUSTOM SCRIPT NAME POSITION ===== */
+
+#grimoire .town-info .edition .meta {
+    transform: translateY(2vw) !important;
+}
