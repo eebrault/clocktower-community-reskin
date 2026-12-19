@@ -241,7 +241,6 @@ button:hover,
 
 #grimoire .nameplate {
     font-family: var(--font) !important;
-    background-image: none !important;
     background-color: var(--raised) !important;
     text-shadow: none !important;
     border-radius: 5px !important;
