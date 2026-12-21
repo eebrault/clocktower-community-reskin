@@ -996,7 +996,7 @@ dialog.modal #modal-description .grimoire li > .token {
 [class*="chat-video"][data-speaking="true"],
 [class*="chat-video"]:before {
     outline: none !important;
-    box-shadow: 0 0 0 2px var(--voice-color), 0 0 50px var(--voice-color) !important;
+    box-shadow: 0 0 0 2px var(--seat-color), 0 0 50px var(--seat-color) !important;
     border-color: var(--seat-color) !important;
     border-radius: 50% !important;
     z-index: 2;
