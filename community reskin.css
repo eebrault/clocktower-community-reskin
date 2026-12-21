@@ -930,7 +930,7 @@ dialog.modal #modal-description .grimoire li > .token {
     background-color: #dce0e8 !important;
 }
 /*
-/* ===== PERSONAL TOKEN RAINBOW GLOW ===== 
+/* ===== PERSONAL TOKEN RAINBOW GLOW ===== */
 
 @keyframes rainbow-seat-glow {
     0% {
@@ -958,7 +958,7 @@ dialog.modal #modal-description .grimoire li > .token {
 
 #grimoire ul.storytellers > li.storyteller
 .player-avatar.chat-video::before {
-    outline-color: #c4b5fd !important;
+    outline-color: #dce0e8 !important;
 }
 
 
@@ -975,7 +975,7 @@ dialog.modal #modal-description .grimoire li > .token {
     align-items: center;
     justify-content: center;
     border-radius: 50% !important;
-    border: 2px solid #3c3c3c;
+    border: 2px solid var(--seatcolor);
     box-shadow: 0 4px 10px rgba(0,0,0,0.5);
     cursor: pointer;
     transition: all 0.2s ease;
@@ -992,17 +992,17 @@ dialog.modal #modal-description .grimoire li > .token {
 }
 /*===== RAINBOW SPEAKING INDICATORS ===== */
 
-#grimoire #center ul.circle > li
+/*#grimoire #center ul.circle > li
 .player-avatar.chat-video::before {
-    outline-color: var(--seat-color, #ffd166) !important;
-}
+    outline-color: var(--seat-color) !important;
+}*/
 /* --- 3. Thin & Colored Sound Activity Ring --- */
 [class*="chat-video"].is-speaking,
 [class*="chat-video"][data-speaking="true"],
 [class*="chat-video"]:before {
     outline: none !important;
     box-shadow: 0 0 0 2px var(--seat-color), 0 0 50px var(--seat-color) !important;
-    border-color: var(--seat-color) !important;
+    border-color: var(--seat-color, #dce0e8) !important;
     border-radius: 50% !important;
     z-index: 2;
 }
@@ -1048,7 +1048,7 @@ dialog.modal #modal-description .grimoire li > .token {
     visibility: visible;
 }
 
-/*---6. custom voice line color---
+/*---6. custom voice line color---*/
 
 chat-video:before {
   outline: 
@@ -1059,7 +1059,7 @@ chat-video:before {
 
 #grimoire.session:not(.has-avatars) .player:after {
     border: 5px solid hsl(from var(--seat-color, hsl(268deg,100%,100%)) h 50% calc(25% + 50% * var(--volume) / 100)) !important;
-}*/
+}
 
 /* --- 7. Shrink nameplates 80% --- */
 [class*="nameplate"]{
