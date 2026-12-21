@@ -916,12 +916,54 @@ dialog.modal ul.tokens .token {
     transform: translateY(2vw) !important;
 }
 
+/* ===== BLANK PLAYER WHISPER TOKENS ===== */
 
-
-/* --- Color Variable --- */
-:root {
-    --voice-color: #9b8daa;
+#grimoire #whispers li.video > .token:not(.has-role) {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
 }
+
+/* ===== SPY GRIMOIRE TOKENS ===== */
+
+dialog.modal #modal-description .grimoire li > .token {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
+}
+
+/* ===== PERSONAL TOKEN RAINBOW GLOW ===== */
+
+@keyframes rainbow-seat-glow {
+    0% {
+        box-shadow: 0 0 var(--seat-color);
+        border-color: var(--seat-color);
+    }
+    100% {
+        box-shadow: 0 0 20px 16px #0000;
+        border-color: var(--seat-color);
+    }
+}
+
+#grimoire #center ul.circle > li > .player.you:not([class*="alignment-"]) > .token {
+    animation: rainbow-seat-glow 5s ease-in-out infinite !important;
+}
+
+/* ===== RAINBOW SPEAKING INDICATORS ===== 
+
+#grimoire #center ul.circle > li
+.player-avatar.chat-video::before {
+    outline-color: var(--seat-color, #ffd166) !important;
+}*/
+
+/* ===== STORYTELLER SPEAKING INDICATORS =====
+
+#grimoire ul.storytellers > li.storyteller
+.player-avatar.chat-video::before {
+    outline-color: #c4b5fd !important;
+}
+*/
+
+
+/*eebee additions*/
 
 /* --- 1. Force the Container to be a Perfect Circle --- */
 [class*="chat-video"] {
@@ -955,7 +997,7 @@ dialog.modal ul.tokens .token {
 [class*="chat-video"]:before {
     outline: none !important;
     box-shadow: 0 0 0 2px var(--voice-color), 0 0 50px var(--voice-color) !important;
-    border-color: var(--voice-color) !important;
+    border-color: var(--seat-color) !important;
     border-radius: 50% !important;
     z-index: 2;
 }
@@ -1003,19 +1045,15 @@ dialog.modal ul.tokens .token {
 
 /*---6. custom voice line color---*/
 
-:root {
-  --custom-voice-line-color: #9b8daa;
-}
-
-.chat-video:before {
+chat-video:before {
   outline: 
     calc(var(--volume-width) * (clamp(15, var(--volume,0), 30) - 15) / 15) 
     solid 
-    hsl(from var(--custom-voice-line-color, hsl(268deg,100%,100%)) h 50% calc(25% + 50% * var(--volume) / 100)) !important;
+    hsl(from var(--seat-color, hsl(268deg,100%,100%)) h 50% calc(25% + 50% * var(--volume) / 100)) !important;
 }
 
 #grimoire.session:not(.has-avatars) .player:after {
-    border: 5px solid hsl(from var(--custom-voice-line-color, hsl(268deg,100%,100%)) h 50% calc(25% + 50% * var(--volume) / 100)) !important;
+    border: 5px solid hsl(from var(--seat-color, hsl(268deg,100%,100%)) h 50% calc(25% + 50% * var(--volume) / 100)) !important;
 }
 
 /* --- 7. Shrink nameplates 80% --- */
