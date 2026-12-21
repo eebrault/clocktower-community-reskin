@@ -882,7 +882,6 @@ dialog.modal ul.tokens .token {
 #grimoire .player-avatar[style*="/assets/avatar1-"] {
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23fcd34d' stroke-width='2.5' stroke-linecap='round'%3E%3Ccircle cx='32' cy='32' r='24'/%3E%3Ccircle cx='24' cy='26' r='2' fill='%23fcd34d'/%3E%3Ccircle cx='40' cy='26' r='2' fill='%23fcd34d'/%3E%3Cpath d='M21 36 Q32 49 43 36'/%3E%3C/svg%3E") !important;
 }
-}
 
 /* ===== ENDGAME REVEAL LIFE TOKENS ===== */
 
@@ -952,6 +951,7 @@ dialog.modal #modal-description .grimoire li > .token {
 #grimoire #center ul.circle > li
 .player-avatar.chat-video::before {
     outline-color: var(--seat-color, #ffd166) !important;
+     border-radius: 50% !important;
 }
 
 /* ===== STORYTELLER SPEAKING INDICATORS ===== */
@@ -959,6 +959,7 @@ dialog.modal #modal-description .grimoire li > .token {
 #grimoire ul.storytellers > li.storyteller
 .player-avatar.chat-video::before {
     outline-color: #c4b5fd !important;
+     border-radius: 50% !important;
 }
 
 /** eebee edits*/
