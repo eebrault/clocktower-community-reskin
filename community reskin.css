@@ -989,7 +989,18 @@ dialog.modal #modal-description .grimoire li > .token {
     border-radius: 50% !important;
 }
 
-/* --- 3. Name Tag --- */
+/* --- 3. Thin & Colored Sound Activity Ring --- */
+[class*="chat-video"].is-speaking,
+[class*="chat-video"][data-speaking="true"],
+[class*="chat-video"]:before {
+    outline: none !important;
+    box-shadow: 0 0 0 2px var(--voice-color), 0 0 50px var(--voice-color) !important;
+    border-color: var(--voice-color) !important;
+    border-radius: 50% !important;
+    z-index: 2;
+}
+
+/* --- 4. Name Tag --- */
 [class*="chat-video"] .name-container {
     position: absolute;
     bottom: -10px;
@@ -1005,7 +1016,49 @@ dialog.modal #modal-description .grimoire li > .token {
     font-size: 11px;
 }
 
-/* --- 4. Shrink nameplates 80% --- */
+/* --- 5. Tooltip Overlay --- */
+[class*="chat-video"]::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+    font-size: 12px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    z-index: 1000;
+    pointer-events: none;
+}
+
+[class*="chat-video"]:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+/*---6. custom voice line color---*/
+
+:root {
+  --custom-voice-line-color: #9b8daa;
+}
+
+.chat-video:before {
+  outline: 
+    calc(var(--volume-width) * (clamp(15, var(--volume,0), 30) - 15) / 15) 
+    solid 
+    hsl(from var(--custom-voice-line-color, hsl(268deg,100%,100%)) h 50% calc(25% + 50% * var(--volume) / 100)) !important;
+}
+
+#grimoire.session:not(.has-avatars) .player:after {
+    border: 5px solid hsl(from var(--custom-voice-line-color, hsl(268deg,100%,100%)) h 50% calc(25% + 50% * var(--volume) / 100)) !important;
+}
+
+/* --- 7. Shrink nameplates 80% --- */
 [class*="nameplate"]{
   scale:0.80 !important;
   transform-origin: center center !important;
