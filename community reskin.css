@@ -979,13 +979,3 @@ dialog.modal #modal-description .grimoire li > .token {
     transition: all 0.2s ease;
 }
 
-/* --- 2. Fix the Video/Avatar Shape --- */
-[class*="chat-video"] video,
-[class*="chat-video"] img,
-[class*="chat-video"] .video {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 50% !important;
-}
-
