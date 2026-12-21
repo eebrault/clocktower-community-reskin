@@ -916,12 +916,52 @@ dialog.modal ul.tokens .token {
     transform: translateY(2vw) !important;
 }
 
+/* ===== BLANK PLAYER WHISPER TOKENS ===== */
 
-
-/* --- Color Variable --- */
-:root {
-    --voice-color: #9b8daa;
+#grimoire #whispers li.video > .token:not(.has-role) {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
 }
+
+/* ===== SPY GRIMOIRE TOKENS ===== */
+
+dialog.modal #modal-description .grimoire li > .token {
+    background-image: none !important;
+    background-color: #dce0e8 !important;
+}
+
+/* ===== PERSONAL TOKEN RAINBOW GLOW ===== */
+
+@keyframes rainbow-seat-glow {
+    0% {
+        box-shadow: 0 0 var(--seat-color);
+        border-color: var(--seat-color);
+    }
+    100% {
+        box-shadow: 0 0 20px 16px #0000;
+        border-color: var(--seat-color);
+    }
+}
+
+#grimoire #center ul.circle > li > .player.you:not([class*="alignment-"]) > .token {
+    animation: rainbow-seat-glow 5s ease-in-out infinite !important;
+}
+
+/* ===== RAINBOW SPEAKING INDICATORS ===== */
+
+#grimoire #center ul.circle > li
+.player-avatar.chat-video::before {
+    outline-color: var(--seat-color, #ffd166) !important;
+}
+
+/* ===== STORYTELLER SPEAKING INDICATORS ===== */
+
+#grimoire ul.storytellers > li.storyteller
+.player-avatar.chat-video::before {
+    outline-color: #c4b5fd !important;
+}
+
+/** eebee edits*/
 
 /* --- 1. Force the Container to be a Perfect Circle --- */
 [class*="chat-video"] {
