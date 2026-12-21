@@ -4,6 +4,8 @@ A community-created custom CSS theme for the Blood on the Clocktower online app.
 
 ## About
 
+This is my addition to the Community Reskin created by @lenaunicornlove-1.
+
 Community Reskin was created to give players, storytellers and content creators an alternative visual experience while continuing to enjoy the game with their communities.
 
 The theme replaces as much of the original app styling and decorative branding as possible with a clean, modern interface featuring a soft rainbow color palette.
@@ -40,7 +42,7 @@ No downloads required!
 
 5. Enter the following URL:
 
-   https://raw.githubusercontent.com/lenaunicornlove-1/clocktower-community-reskin/refs/heads/main/community%20reskin.css
+   https://raw.githubusercontent.com/eebrault/clocktower-community-reskin/refs/heads/main/community%20reskin.css
 
 6. Ensure **Custom CSS Rules** is enabled.
 
