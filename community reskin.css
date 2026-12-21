@@ -935,10 +935,12 @@ dialog.modal #modal-description .grimoire li > .token {
     0% {
         box-shadow: 0 0 var(--seat-color);
         border-color: var(--seat-color);
+         border-radius: 50% !important;
     }
     100% {
         box-shadow: 0 0 20px 16px #0000;
         border-color: var(--seat-color);
+         border-radius: 50% !important;
     }
 }
 
