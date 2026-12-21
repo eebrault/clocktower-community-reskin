@@ -996,7 +996,7 @@ dialog.modal #modal-description .grimoire li > .token {
 .player-avatar.chat-video::before {
     outline-color: var(--seat-color, #ffd166) !important;
 }
-/* --- 3. Thin & Colored Sound Activity Ring --- 
+/* --- 3. Thin & Colored Sound Activity Ring --- */
 [class*="chat-video"].is-speaking,
 [class*="chat-video"][data-speaking="true"],
 [class*="chat-video"]:before {
@@ -1005,7 +1005,7 @@ dialog.modal #modal-description .grimoire li > .token {
     border-color: var(--seat-color) !important;
     border-radius: 50% !important;
     z-index: 2;
-}*/
+}
 
 /* --- 4. Name Tag --- */
 [class*="chat-video"] .name-container {
