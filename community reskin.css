@@ -989,7 +989,23 @@ dialog.modal #modal-description .grimoire li > .token {
     border-radius: 50% !important;
 }
 
-/* --- 6. Shrink nameplates 80% --- */
+/* --- 3. Name Tag --- */
+[class*="chat-video"] .name-container {
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+    background: rgba(0,0,0,0.85);
+    padding: 2px 10px;
+    border-radius: 10px;
+    border: 1px solid #555;
+    white-space: nowrap;
+    color: white;
+    font-size: 11px;
+}
+
+/* --- 4. Shrink nameplates 80% --- */
 [class*="nameplate"]{
   scale:0.80 !important;
   transform-origin: center center !important;
