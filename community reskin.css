@@ -947,20 +947,20 @@ dialog.modal #modal-description .grimoire li > .token {
     animation: rainbow-seat-glow 5s ease-in-out infinite !important;
 }
 
-/* ===== RAINBOW SPEAKING INDICATORS ===== 
+/* ===== RAINBOW SPEAKING INDICATORS ===== */
 
 #grimoire #center ul.circle > li
 .player-avatar.chat-video::before {
     outline-color: var(--seat-color, #ffd166) !important;
-}*/
+}
 
-/* ===== STORYTELLER SPEAKING INDICATORS =====
+/* ===== STORYTELLER SPEAKING INDICATORS =====*/
 
 #grimoire ul.storytellers > li.storyteller
 .player-avatar.chat-video::before {
     outline-color: #c4b5fd !important;
 }
-*/
+
 
 
 /*eebee additions*/
@@ -991,7 +991,7 @@ dialog.modal #modal-description .grimoire li > .token {
     border-radius: 50% !important;
 }
 
-/* --- 3. Thin & Colored Sound Activity Ring --- */
+/* --- 3. Thin & Colored Sound Activity Ring --- 
 [class*="chat-video"].is-speaking,
 [class*="chat-video"][data-speaking="true"],
 [class*="chat-video"]:before {
@@ -1000,7 +1000,7 @@ dialog.modal #modal-description .grimoire li > .token {
     border-color: var(--seat-color) !important;
     border-radius: 50% !important;
     z-index: 2;
-}
+}*/
 
 /* --- 4. Name Tag --- */
 [class*="chat-video"] .name-container {
@@ -1043,7 +1043,7 @@ dialog.modal #modal-description .grimoire li > .token {
     visibility: visible;
 }
 
-/*---6. custom voice line color---*/
+/*---6. custom voice line color---
 
 chat-video:before {
   outline: 
@@ -1054,7 +1054,7 @@ chat-video:before {
 
 #grimoire.session:not(.has-avatars) .player:after {
     border: 5px solid hsl(from var(--seat-color, hsl(268deg,100%,100%)) h 50% calc(25% + 50% * var(--volume) / 100)) !important;
-}
+}*/
 
 /* --- 7. Shrink nameplates 80% --- */
 [class*="nameplate"]{
